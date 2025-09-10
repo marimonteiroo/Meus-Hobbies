@@ -1,0 +1,39 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #5fcaf5;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  .container {
+    background-color: rgb(104, 160, 233);
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #65bdf0;
+    box-shadow: 0 0 10px rgb(8, 44, 250);
+  }
+  
+  .imagem {
+    width: 100%;
+    height: auto;
+    border: 2px solid #598cec;
+    margin-bottom: 15px;
+  }
+  
+  .video {
+    width: 100%;
+    margin: 20px 0;
+    border: 2px solid #e8f1f3;
+  }
+  
+  .links a {
+    text-decoration: none;
+    margin: 0 10px;
+    color: #0077cc;
+  }
+  
+  .links a:hover {
+    text-decoration: underline;
+  }
+  
